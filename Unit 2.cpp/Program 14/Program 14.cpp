@@ -1,0 +1,33 @@
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+class University {
+public:
+
+    // Nested class
+    class Department {
+    private:
+        string name;
+
+    public:
+        Department(string departmentName) {
+            name = departmentName;
+        }
+
+        void display() const {
+            cout << "Department: " << name << endl;
+        }
+    };
+};
+
+int main() {
+    University::Department department(
+        "Artificial Intelligence and Data Science"
+    );
+
+    department.display();
+
+    return 0;
+}
