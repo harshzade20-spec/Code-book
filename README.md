@@ -1,26 +1,38 @@
-C++ Code Book
+A collection of C++ programs, OOP practicals, and mini-projects organized unit-wise for learning and academic practice.
 
-A collection of C++ programs and mini-projects covering fundamental and advanced Object-Oriented Programming (OOP) concepts. This repository is organized unit-wise and is useful for engineering students, practice, assignments, viva preparation, and revision.
+👨‍💻 Author
 
-📌 About the Project
+Harsh Zade
 
-This C++ Code Book contains practical programs based on:
+GitHub: @harshzade20-spec
 
-C++ fundamentals
+📌 About This Repository
+
+This repository is a C++ Code Book containing programs from different units of Object-Oriented Programming.
+
+It covers concepts from basic C++ programming to advanced OOP topics such as:
+
+Variables and data types
+
+Conditional statements
+
+Arrays
+
+Functions
 
 Classes and objects
 
 Constructors and destructors
 
-Static members
+Static data members
 
-Inline functions
-
-Friend functions and friend classes
+Encapsulation
 
 Inheritance
 
-Types of inheritance
+Public, private and protected members
+
+Single and multiple inheritance
 
 Constructor/destructor in inheritance
 
@@ -30,27 +42,21 @@ Virtual functions
 
 Abstract classes
 
-Multiple and hybrid inheritance
+Pure virtual functions
 
-Virtual base classes
-
-Nested classes
-
-Function overloading
+Polymorphism
 
 Operator overloading
 
-Runtime polymorphism
+Friend functions/classes
 
-Pure virtual functions
+Nested classes
 
-Dynamic binding
-
-Practical OOP mini-projects
+Real-world OOP modelling
 
 📂 Repository Structure
 
-Code-Book/
+Code-Book-main/
 │
 ├── Unit 1.cpp/
 │   ├── Program 1/
@@ -65,6 +71,7 @@ Code-Book/
 ├── Unit 2.cpp/
 │   ├── Program 1/
 │   ├── Program 2/
+│   ├── Program 3/
 │   ├── ...
 │   ├── Program 14/
 │   ├── Mini Project 1/
@@ -77,23 +84,49 @@ Code-Book/
     ├── ...
     └── Program 16/
 
-📚 Unit 1 – C++ Fundamentals and Basic OOP
+📊 Repository Contents
 
-Unit 1 contains introductory C++ and basic OOP programs.
+Section
+
+Contents
+
+Unit 1
+
+8 programs
+
+Unit 2
+
+14 programs + 2 mini-projects
+
+Unit 3
+
+16 programs
+
+Total
+
+40 programs + 2 mini-projects
+
+📚 Unit 1 — C++ & OOP Fundamentals
+
+Unit 1 starts with fundamental C++ programming and introduces the basic concepts required for Object-Oriented Programming.
 
 Topics Covered
 
-Basic data types and output
+Basic input/output
 
-Conditional statements
+Variables and data types
 
-Arrays and loops
+if-else
 
-Functions and function declaration
+Arrays
+
+Functions
 
 Classes and objects
 
-Constructors and destructors
+Constructors
+
+Destructors
 
 Static data members
 
@@ -101,21 +134,27 @@ Inline functions
 
 Friend functions
 
-Example Concepts
+Programs
 
-class Student {
-public:
-    string name;
-    int age;
+Basic C++ data types and output
 
-    void show() {
-        cout << name << " " << age << endl;
-    }
-};
+Pass/Fail using conditional statements
 
-📚 Unit 2 – Inheritance
+Array implementation
 
-Unit 2 focuses mainly on inheritance and advanced OOP concepts.
+Function declaration and definition
+
+Class and object
+
+Constructor and destructor
+
+Static data member
+
+Inline function and friend function
+
+📚 Unit 2 — Inheritance & Advanced OOP
+
+Unit 2 focuses mainly on inheritance and class relationships.
 
 Topics Covered
 
@@ -135,9 +174,7 @@ Multiple inheritance
 
 Hierarchical inheritance
 
-Hybrid inheritance
-
-Constructor and destructor in inheritance
+Constructor and destructor in derived classes
 
 Function overriding
 
@@ -145,49 +182,65 @@ Virtual functions
 
 Abstract classes
 
-Pure virtual functions
-
-Virtual base classes
-
 Friend classes
 
 Nested classes
 
-Ambiguity in multiple inheritance
+Programs
+
+The unit contains 14 OOP programs demonstrating different inheritance and advanced OOP concepts.
 
 Mini Projects
 
-🚗 Vehicle Rental System
+🚗 Mini Project 1 — Vehicle Rental System
 
-Demonstrates inheritance and runtime polymorphism using:
+Demonstrates a vehicle-based class hierarchy with:
 
-Vehicle
+Vehicle information
 
-Car
+Registration number
 
-Bike
+Rental rate
 
-Bus
+Inheritance
 
-👨‍💼 Employee Salary System
+Virtual functions
 
-Demonstrates an abstract Employee class and different employee types with overridden salary-calculation functions.
+Rental calculation
 
-📚 Unit 3 – Polymorphism and Operator Overloading
+👨‍💼 Mini Project 2 — Employee Salary System
 
-Unit 3 focuses on compile-time and run-time polymorphism.
+Demonstrates:
+
+Employee base class
+
+Derived employee classes
+
+Protected members
+
+Pure virtual functions
+
+Runtime polymorphism
+
+Salary calculation
+
+📚 Unit 3 — Polymorphism & Operator Overloading
+
+Unit 3 focuses on advanced C++ concepts.
 
 Topics Covered
 
 Function overloading
 
-Unary operator overloading
+Operator overloading
 
-Binary operator overloading
+Unary operator overloading
 
 Prefix and postfix operators
 
-Friend function operator overloading
+Binary operator overloading
+
+Friend operator functions
 
 Function overriding
 
@@ -201,145 +254,208 @@ Pure virtual functions
 
 Virtual destructors
 
-Passing objects by value and reference
+Payment systems
 
-Practical polymorphism examples
+Employee salary systems
 
-Example
+Programs
 
-class Complex {
-private:
-    int real;
-    int imaginary;
+Function overloading
 
-public:
-    Complex(int r = 0, int i = 0)
-        : real(r), imaginary(i) {}
+Function overloading for area calculation
 
-    Complex operator+(const Complex& other) const {
-        return Complex(real + other.real,
-                       imaginary + other.imaginary);
-    }
-};
+Unary minus operator overloading
+
+Prefix and postfix increment operator
+
+Complex number addition
+
+Relational operator overloading
+
+Friend function operator overloading
+
+Function overriding
+
+Runtime polymorphism using virtual functions
+
+Shape and area using inheritance
+
+Abstract Shape class
+
+Polymorphic Shape collection
+
+Virtual destructor
+
+Runtime function overriding
+
+Payment system using abstraction
+
+Employee salary system using abstract classes
+
+🧠 Main OOP Concepts
+
+Concept
+
+Description
+
+Class
+
+Blueprint for creating objects
+
+Object
+
+Instance of a class
+
+Encapsulation
+
+Binding data and functions together
+
+Inheritance
+
+Creating a new class from an existing class
+
+Polymorphism
+
+One interface with different implementations
+
+Abstraction
+
+Hiding implementation details
+
+Constructor
+
+Initializes an object
+
+Destructor
+
+Performs cleanup when an object is destroyed
+
+Virtual Function
+
+Enables runtime polymorphism
+
+Pure Virtual Function
+
+Makes a class abstract
+
+Operator Overloading
+
+Gives operators special meaning for objects
+
+Friend Function
+
+Can access private/protected class members
+
+Friend Class
+
+Can access private/protected members of another class
+
+Nested Class
+
+Class declared inside another class
 
 🛠️ Technologies Used
 
-Language: C++
+Programming Language: C++
 
-Compiler: GCC / MinGW / MSVC
+Compiler: GCC / MinGW
 
-IDE: Visual Studio Code / Code::Blocks / Visual Studio
+IDE: Visual Studio Code
 
-Version Control: Git and GitHub
+Version Control: Git
 
-▶️ How to Run the Programs
+Repository: GitHub
+
+▶️ How to Run
 
 1. Clone the Repository
 
-git clone https://github.com/YOUR-USERNAME/Code-Book.git
+git clone https://github.com/harshzade20-spec/Code-Book.git
 
 2. Open the Project
 
-Open the cloned folder in Visual Studio Code or your preferred C++ IDE.
+Open the cloned folder in Visual Studio Code.
 
-3. Compile a Program
+3. Open Any .cpp File
 
-Using g++:
+For example:
 
-g++ "Program 1.cpp" -o program
+Unit 3.cpp/Program 5/Program 5.cpp
 
-4. Run the Program
+4. Compile
+
+g++ "Program 5.cpp" -o program5
+
+5. Run
 
 Windows
 
-program.exe
+.\program5.exe
 
 Linux / macOS
 
-./program
+./program5
 
-Note: File and folder names contain spaces in some places, so use quotation marks around paths when necessary.
+📸 Output
 
-🎯 Purpose
+The repository also contains output screenshots for many programs.
 
-This repository is created for:
+Each program folder can contain:
 
-📖 C++ learning
+.cpp source code
 
-💻 Programming practice
+Compiled .exe file
 
-🎓 Engineering practicals
+Output screenshot
 
-📝 Assignment preparation
+This makes the repository useful for practical submission and revision.
 
-🎤 OOP viva preparation
+🎯 Purpose of the Project
 
-🔄 Revision of OOP concepts
+The purpose of this repository is to:
 
-🚀 Building a strong C++ programming foundation
+Practice C++ programming
 
-📈 Learning Outcomes
+Understand OOP concepts practically
 
-After completing these programs, you should be able to:
+Learn class-based programming
 
-Understand the basic syntax of C++
+Practice inheritance and polymorphism
 
-Create and use classes and objects
+Understand operator overloading
 
-Implement constructors and destructors
+Prepare for OOP practical examinations
 
-Use inheritance effectively
+Maintain academic programs in one GitHub repository
 
-Understand different types of inheritance
+🎓 Suitable For
 
-Implement function and operator overloading
+This repository can be useful for:
 
-Use virtual and pure virtual functions
+Engineering students
 
-Implement runtime polymorphism
+C++ beginners
 
-Create abstract classes
+OOP learners
 
-Work with friend functions and friend classes
+Practical assignments
 
-Understand practical applications of OOP concepts
+Viva preparation
 
-🤝 Contributing
+Programming practice
 
-Contributions are welcome!
-
-If you want to improve this repository:
-
-Fork the repository.
-
-Create a new branch.
-
-Add or improve a C++ program.
-
-Commit your changes.
-
-Push the branch.
-
-Create a Pull Request.
-
-Example:
-
-git checkout -b feature/new-program
-git add .
-git commit -m "Add new C++ program"
-git push origin feature/new-program
-
-📜 License
-
-This project is intended for educational and learning purposes.
-
-You are free to use the programs for learning, practice, and academic reference.
+Academic reference
 
 👨‍💻 Author
 
-Om Hedawoo
+Harsh Zade
 
-Engineering Student
-Artificial Intelligence & Data Science
+GitHub: @harshzade20-spec
 
-⭐ If this repository helps you in learning C++, consider giving it a Star on GitHub!
+⭐ Support
+
+If this repository helps you learn C++ and OOP, consider giving the repository a ⭐ Star on GitHub.
+
+📄 License
+
+This repository is intended primarily for educational and academic purposes.
